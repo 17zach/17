@@ -259,6 +259,7 @@ class Rig {
   update(dt, cam) {
     const inp = this.input;
     if (inp.lookActive) { this.yaw -= inp.dx * .0032; this.pitch = clamp(this.pitch - inp.dy * .0032, -1.3, 1.3); }
+    inp.dx = 0; inp.dy = 0; inp.zoom = 0;
     const k = inp.keys, mv = new THREE.Vector3();
     const fx = Math.sin(this.yaw), fz = Math.cos(this.yaw);
     if (k['KeyW'] || k['ArrowUp']) mv.add(new THREE.Vector3(fx, 0, fz));
