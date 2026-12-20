@@ -1,5 +1,5 @@
 // 微缩传奇 SCALE LEGENDS —— 基础可玩版主逻辑
-import * as THREE from './vendor/three.module.js';
+import * as THREE from './three.module.js';
 import { CATALOG, MAKERS, getCatalogItem } from './catalog.js';
 import { DIALOGUE, getNode } from './dialogue.js';
 
